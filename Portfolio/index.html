@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Your Name, a student and aspiring developer.">
+  <title>Your Name| Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="logo" href="#home">ASMITHA LEKKALA<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="themeBtn" class="theme-btn" type="button" aria-label="Switch colour theme">Dark mode</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1 id="greeting">Hello, I'm <span>ASMITHA LEKKALA</span></h1>
+        <p class="tagline">A curious student learning to turn ideas into useful digital experiences.</p>
+        <p class="hero-note">I enjoy solving problems, learning new technologies and building projects that make a difference.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="profile-image" src="images/asmitha.jpeg" alt="asmitha">
+        <span class="image-caption">Aspiring developer</span>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE INTRODUCTION</p>
+        <h2>About me</h2>
+      </div>
+      <div class="about-card">
+        <p>I am a student at <strong>RGUKT NUZVID</strong>, interested in technology and software development. I am building my foundation in programming and web development through hands-on practice. I believe consistent learning, curiosity and teamwork are important for creating meaningful solutions.</p>
+        <h3>My interests</h3>
+        <ul class="interest-list">
+          <li>Reading</li><li>Problem solving</li><li>cdramas</li><li>Learning new technologies</li><li>singing</li>
+        </ul>
+        <h3>My learning journey</h3>
+        <ol class="journey-list">
+          <li>Understand the fundamentals.</li>
+          <li>Practise by building small projects.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading">
+        <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+        <h2>Education</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>My educational qualifications</caption>
+          <thead><tr><th scope="col">Course</th><th scope="col">Institute</th><th scope="col">Year</th></tr></thead>
+          <tbody>
+            <tr><td>B.Tech-CSE</td><td>RGUKT NUZVID</td><td>2025-2029</td></tr>
+            <tr><td>Intermediate</td><td>RGUKT NUZVID</td><td>2023-2025</td></tr>
+            <tr><td>SSC</td><td>ZILLA PARISHAD</td><td>2022-2023</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2>Skills</h2>
+        <p>Technologies and tools I am developing confidence in.</p>
+      </div>
+      <div id="skillsGrid" class="skills-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Projects</h2>
+        <p>A few examples of my learning and practice.</p>
+      </div>
+      <div class="filter-row" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="All" type="button">All</button>
+      </div>
+      <div id="projectsGrid" class="projects-grid"></div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Contact me</h2>
+        <p>Have a question or an opportunity? Send me a message.</p>
+      </div>
+      <div class="contact-layout">
+        <form id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+          </div>
+          <div class="form-field">
+            <label for="msg">Your message</label>
+            <textarea id="msg" name="msg" rows="5" placeholder="Write at least 10 characters..." required></textarea>
+          </div>
+          <button class="button primary" type="submit">Send message</button>
+          <p id="formMsg" class="form-message" role="status"></p>
+        </form>
+        <aside class="contact-aside">
+          <h3>Find me online</h3>
+          <p><a href="https://github.com/asmi-cs" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></p>
+          <p><a href="https://www.linkedin.com/in/asmitha-lekkala-b17a22366?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a></p>
+          <p><a href="mailto:your.email@example.com">your.email@example.com</a></p>
+          <h3>Campus map</h3>
+          <iframe title="OpenStreetMap view" src="https://www.openstreetmap.org/export/embed.html?bbox=80.75%2C16.78%2C80.82%2C16.84&layer=mapnik" loading="lazy"></iframe>
+          <p class="map-note">Replace this map location if you want to show a different campus.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Your Name. Built with HTML, CSS and JavaScript.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+  <button id="backToTop" class="back-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
