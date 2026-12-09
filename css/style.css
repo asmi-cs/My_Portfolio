@@ -112,3 +112,161 @@ textarea { resize: vertical; }
   .site-footer { flex-direction: column; text-align: center; }
   .about-card, .contact-layout form, .contact-aside { padding: 1.2rem; }
 }
+/* Profile photo */
+.hero-image-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-image {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  border: 3px solid white;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+/* Simple student portfolio design */
+
+:root {
+  --primary: #315c49;
+  --primary-dark: #244535;
+  --bg: #fafaf8;
+  --surface: #ffffff;
+  --text: #292929;
+  --muted: #666666;
+  --border: #e5e5e0;
+  --shadow: none;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fafaf8;
+  color: #292929;
+  line-height: 1.7;
+}
+
+.site-header {
+  background: white;
+  border-bottom: 1px solid #e5e5e0;
+  box-shadow: none;
+}
+
+.logo {
+  color: #292929;
+  letter-spacing: 0;
+}
+
+nav a {
+  color: #444;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #315c49;
+}
+
+.section {
+  padding: 65px 0;
+}
+
+.hero {
+  min-height: 450px;
+  gap: 35px;
+}
+
+h1 {
+  font-size: clamp(32px, 5vw, 46px);
+  letter-spacing: -1px;
+}
+
+h2 {
+  font-size: 29px;
+  letter-spacing: 0;
+}
+
+.eyebrow {
+  letter-spacing: 1px;
+}
+
+.tagline {
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.button {
+  border-radius: 5px;
+  box-shadow: none;
+}
+
+.primary {
+  background: #315c49;
+}
+
+.primary:hover {
+  background: #244535;
+}
+
+.secondary {
+  border-radius: 5px;
+}
+
+.about-card,
+.table-wrap,
+.contact-layout form,
+.contact-aside {
+  border-radius: 7px;
+  box-shadow: none;
+}
+
+.skill-card {
+  border-radius: 5px;
+  box-shadow: none;
+  transition: background 0.2s;
+}
+
+.skill-card:hover {
+  background: #f0f3ef;
+}
+
+.project-card {
+  border-radius: 6px;
+  box-shadow: none;
+  transition: transform 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: none;
+}
+
+.project-card img {
+  height: 150px;
+}
+
+input,
+textarea {
+  border-radius: 5px;
+}
+
+.filter-btn {
+  border-radius: 5px;
+}
+
+.site-footer {
+  background: white;
+  border-top: 1px solid #e5e5e0;
+}
+
+@media (max-width: 760px) {
+  .hero {
+      text-align: center;
+  }
+
+  .profile-image {
+      width: 160px;
+      height: 160px;
+  }
+}
